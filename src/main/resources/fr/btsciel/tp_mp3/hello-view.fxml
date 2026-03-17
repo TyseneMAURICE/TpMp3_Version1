@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="397.0" prefWidth="408.0" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="fr.btsciel.tp_mp3.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Button fx:id="buttonFichier" mnemonicParsing="false" text="Ouvrir fichier" />
+      <Label fx:id="labelCheminComplet" prefHeight="29.0" prefWidth="375.0" text="Chemin" />
+      <Label fx:id="labelNomFichier" prefHeight="22.0" prefWidth="378.0" text="Nom" />
+      <HBox prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <Button fx:id="BoutonPlay" disable="true" mnemonicParsing="false" text="Play" />
+            <Label text="       " />
+            <Button fx:id="BoutonStop" disable="true" mnemonicParsing="false" text="Stop" />
+         </children>
+      </HBox>
+   </children>
+    
+</VBox>
